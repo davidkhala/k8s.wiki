@@ -1,0 +1,1 @@
+https://rafay.co/the-kubernetes-current/aks-vs-eks-the-battle-of-managed-kubernetes-services/
