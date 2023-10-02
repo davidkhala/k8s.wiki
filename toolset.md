@@ -10,7 +10,7 @@ the command to bootstrap the cluster.
 # minikube
 [minikube](https://minikube.sigs.k8s.io/) is a tool that lets you run Kubernetes locally. 
 - minikube runs an all-in-one or a multi-node local Kubernetes cluster on your personal computer
-- Like #kind
+- Like #kind. There is no difference between minikube and kind anymore
 # Advanced
 ## kubelet
 the component that runs on all of the machines in your cluster and does things like starting pods and containers.
