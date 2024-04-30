@@ -11,3 +11,11 @@ An ingress lets us route traffic **from outside the cluster** to services inside
 ## Ingress Controller
 An Ingress Controller in your cluster watches for Ingress resources, and attempts to update the server side configuration according to the rules specified in the Ingress.
 - The ingress controller is the application that is deployed to implement those traffic routing rules.
+- k8s does not include an ingress controller by default
+
+[Polular vendor](https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/)
+- [nginx ingress controller](https://www.nginx.com/products/nginx-ingress-controller/)
+- Istio
+
+
+
