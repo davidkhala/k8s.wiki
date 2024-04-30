@@ -2,6 +2,13 @@
 
 What is the different between k8s Ingress object and k8s Service
 - NodePort, ClusterIP, or LoadBalancer are of k8s Service type
+
+# ClusterIP
+ClusterIP 服务是 Kubernetes 的默认服务。
+- 集群内的其它应用都可以访问该服务。
+- 集群外部无法访问, 除非启用 Kubernetes 的 proxy 模式
+
+
 # Ingress
 An ingress lets us route traffic **from outside the cluster** to services inside the cluster. 
 - Typically, the ingress works as a single point of entry for all incoming traffic.
