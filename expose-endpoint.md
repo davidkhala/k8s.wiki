@@ -1,0 +1,1 @@
+暴露服务的方式通常有三种 LoadBalancer Service、ExternalName、NodePort Service，以及 Ingress。
