@@ -25,7 +25,7 @@ Drawback
 暴露服务的默认方式
 - 所有通往你指定的端口的流量都会被转发到对应的服务。没有过滤条件，没有路由
 - 是一种network load balancer，不是app load balancer
-
+- external load balancers can **exist outside of the Kubernetes cluster**.
 
 # Ingress
 An ingress lets us route traffic **from outside the cluster** to services inside the cluster. 
