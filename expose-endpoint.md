@@ -3,6 +3,14 @@
 What is the different between k8s Ingress object and k8s Service
 - NodePort, ClusterIP, or LoadBalancer are of k8s Service type
 
+# ?External IPs
+
+    Purpose: Manually assign an external IP to a service.
+
+    How: Admins configure externalIPs in the service spec.
+
+    Use Case: When you need a fixed IP but don’t want to use a LoadBalancer.
+
 # ClusterIP Service
 ClusterIP 服务是 Kubernetes 的默认服务。
 - 集群内的其它应用都可以访问该服务。
