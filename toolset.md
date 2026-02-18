@@ -13,5 +13,6 @@ the command to bootstrap the cluster.
 - Like #kind but with less support in rootless Podman
 
 # kubelet
+> Kubelet is the primary node agent for launching and monitoring containers.
 the component that runs on all of the machines in your cluster and does things like starting pods and containers.
 - the systemd service
